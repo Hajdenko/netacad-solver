@@ -29,7 +29,7 @@ Skript pro automatické odpovídání na otázky v testech **Cisco NetAcad IT Es
 #### 1. Rozšíření do prohlížeče
 
 Nainstaluj **[User JavaScript & CSS](https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld)** do Chrome a ujisti se, že má povoleno spouštět skripty.
-</br><img src="https://i.ibb.co/QFMvVMyy/image.png" width="625"/>
+</br><img src="https://i.ibb.co/tPxdVJqP/image.png" width="625"/>
 
 #### 2. Otevři NetAcad
 
@@ -37,14 +37,14 @@ Nainstaluj **[User JavaScript & CSS](https://chromewebstore.google.com/detail/us
 
 #### 3. Nové pravidlo
 
-Klikni na ikonu rozšíření → **„New rule: www.netacad.com"** a nastav:
-</br><img src="https://i.ibb.co/C5S4MLWV/image.png" width="200"/>
+Klikni na ikonu rozšíření když jsi na netacad.com → **„New rule for this site"** a nastav:
+</br><img src="https://i.ibb.co/b8zJWhB/image.png" width="200"/>
 
 | Nastavení | Hodnota |
 |---|---|
 | Název | cokoliv (třeba `NetAcad Solver`) |
 | URL vzor | `https://www.netacad.com/*` |
-| All frames | ✅ zapnuto </br><img src="https://i.ibb.co/HDGLTK4S/brave-Lg-D79g2-PAS.png" width="300" /> |
+| All frames | ✅ zapnuto </br><img src="https://i.ibb.co/Mbc2Nbf/image.png" width="300" /> |
 
 #### 4. Vlož skript
 
@@ -57,7 +57,7 @@ const API_KEY = 'TVŮJ_API_KLÍČ';
 
 #### 5. Ulož a obnov stránku
 
-Klikni na **Save** tlačítko: <img src="https://i.ibb.co/tMF578yQ/image.png" width="30"/> vpravo nahoře, zavři nastavení a refreshni netacad.com.
+Klikni na **Save** tlačítko: <img src="https://i.ibb.co/sJHvJLgT/image.png" width="30"/> vpravo nahoře, zavři nastavení a refreshni netacad.com.
 
 ---
 
@@ -138,7 +138,7 @@ A script that automatically answers questions in **Cisco NetAcad IT Essentials**
 #### 1. Browser extension
 
 Install **[User JavaScript & CSS](https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld)** in Chrome and make sure it's allowed to run user scripts.
-</br><img src="https://i.ibb.co/QFMvVMyy/image.png" width="605"/>
+</br><img src="https://i.ibb.co/tPxdVJqP/image.png" width="605"/>
 
 #### 2. Open NetAcad
 
@@ -146,14 +146,14 @@ Install **[User JavaScript & CSS](https://chromewebstore.google.com/detail/user-
 
 #### 3. New rule
 
-Click the extension icon → **"New rule: www.netacad.com"** and configure:
-</br><img src="https://i.ibb.co/C5S4MLWV/image.png" width="200"/>
+Click the extension icon while on the website netacad.com → **"New rule for this site"** and configure:
+</br><img src="https://i.ibb.co/b8zJWhB/image.png" width="200"/>
 
 | Setting | Value |
 |---|---|
 | Name | anything (e.g. `NetAcad Solver`) |
 | URL pattern | `https://www.netacad.com/*` |
-| All frames | ✅ enabled </br><img src="https://i.ibb.co/HDGLTK4S/brave-Lg-D79g2-PAS.png" width="300" /> |
+| All frames | ✅ enabled </br><img src="https://i.ibb.co/Mbc2Nbf/image.png" width="300" /> |
 
 #### 4. Paste the script
 
@@ -167,7 +167,7 @@ Free key at [console.groq.com](https://console.groq.com).
 
 #### 5. Save and refresh
 
-Hit **Save**: <img src="https://i.ibb.co/tMF578yQ/image.png" width="30"/> top right, close the extension, refresh netacad.com.
+Hit **Save**: <img src="https://i.ibb.co/sJHvJLgT/image.png" width="30"/> top right, close the extension, refresh netacad.com.
 
 ---
 
