@@ -29,7 +29,7 @@ Skript pro automatické odpovídání na otázky v testech **Cisco NetAcad IT Es
 #### 1. Rozšíření do prohlížeče
 
 Nainstaluj **[User JavaScript & CSS](https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld)** do Chrome a ujisti se, že má povoleno spouštět skripty.
-</br><img src="https://i.ibb.co/tPxdVJqP/image.png" width="625"/>
+</br><img width="625" alt="image" src="https://github.com/user-attachments/assets/646269bf-9de0-4ad0-97b2-32baea7a7e4f" />
 
 #### 2. Otevři NetAcad
 
