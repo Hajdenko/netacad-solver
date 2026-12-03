@@ -148,8 +148,10 @@ Install **[User JavaScript & CSS](https://chromewebstore.google.com/detail/user-
 
 #### 3. New rule
 
-Click the extension icon while on the website netacad.com → **"New rule for this site"** and configure:
+Click the extension icon while on the website netacad.com → **"New rule for this site"**:
 </br><img width="200" alt="image" src="https://github.com/user-attachments/assets/d1ae6a77-7a70-4c48-8689-c38f5064d107" />
+</br>
+and configure:
 
 | Setting | Value |
 |---|---|
