@@ -37,8 +37,10 @@ Nainstaluj **[User JavaScript & CSS](https://chromewebstore.google.com/detail/us
 
 #### 3. Nové pravidlo
 
-Klikni na ikonu rozšíření když jsi na netacad.com → **„New rule for this site"** a nastav:
+Klikni na ikonu rozšíření když jsi na netacad.com → **„New rule for this site"**:
 </br><img width="200" alt="image" src="https://github.com/user-attachments/assets/d1ae6a77-7a70-4c48-8689-c38f5064d107" />
+</br>
+a nastav:
 
 | Nastavení | Hodnota |
 |---|---|
